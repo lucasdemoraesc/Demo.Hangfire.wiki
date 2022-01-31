@@ -1,6 +1,6 @@
 O Hangfire é uma biblioteca de [código aberto](https://github.com/HangfireIO) que possibilita e facilita, a criação, execução e gerenciamento de jobs em segundo plano com o Dotnet. Com ele você consegue adicionar chamadas à métodos fora do pipeline de processamento de requisições de sua aplicação.
 
-> A biblioteca é gratuita, inclusive para uso comercial. Mas vale destacar que existem [premium](https://www.hangfire.io/pricing/) com recursos extras.
+> A biblioteca é gratuita, inclusive para uso comercial. Mas vale destacar que existem planos [premium](https://www.hangfire.io/pricing/) com recursos extras.
 
 ## Arquitetura
 
