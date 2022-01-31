@@ -1,0 +1,2 @@
+- [Repositório oficial](https://github.com/HangfireIO)
+- [Documentação oficial](https://docs.hangfire.io/en/latest/)
